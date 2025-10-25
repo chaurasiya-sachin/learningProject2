@@ -1,0 +1,1 @@
+This is my first time when i learn ejs, and i love it beacuse of it easy to learn and friendly syntax without thinking to much about learning curve
